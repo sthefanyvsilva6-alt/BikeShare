@@ -2,4 +2,4 @@
 (Sprint 3)
 
 ## 🏢 Contexto Profissional
-Este projeto faz parte do desafio de desenvolvimento da **GNTEC Holding** para o sistema **BikeShare SP**. O objetivo deste Sprint foi evoluir o MVP (Produto Minimo Viável), saindo de uma estrutura estática para um sistema funcional capaz de gerenciar o inventário de bicicletas em tempo real.
+Este projeto faz parte do desafio de desenvolvimento da **GNTEC Holding** para o sistema **BikeShare SP**. O objetivo deste Sprint foi evoluir o MVP (Produto Minimo Viável), saindo de uma estrutura estática para um sistema funcional capaz de gerenciar o inventário de bicicletas em tempo real..
