@@ -6,7 +6,7 @@ namespace BikeShareSP
     class Program
     {
         // Estrutura de dados simples para simular o banco de dados (UC1)
-        static List<string> bicicletas = new List<string> { "Caloi City - ID 001", "Monark Urban - ID 002" };
+        static List<string> bicicletas = new List<string> { "Caloi City - ID 001", "Monark Urban - ID 002", "Oggi - ID 003" };
 
         static void Main(string[] args)
         {
@@ -31,12 +31,48 @@ namespace BikeShareSP
                         break;
                     case "2":
                         // TODO: Implementar Cadastro conforme [REQ-02] da UC4
-                        Console.WriteLine("Funcionalidade em desenvolvimento...");
+
+                        Console.WriteLine("Digite o nome da bicicleta: ");
+                        string nome = Console.ReadLine();
+
+                        if (nome != " ")
+                        {
+                            bicicletas.Add(nome);
+                            Console.WriteLine("Bike cadastrada");
+                        }
+                        else
+                        {
+                            Console.WriteLine("Erro: espaço em branco");
+                        }
+
                         break;
+                        
                     case "3":
                         // TODO: Implementar Lógica de Aluguel conforme [REQ-03] da UC4
-                        Console.WriteLine("Funcionalidade em desenvolvimento...");
+                        Console.WriteLine("Digite o nome da bike");
+
+                        //Ler oq o ususario digitou e salvar na variavel
+                        string busca = Console.ReadLine();
+
+                      bool achei = false;
+                      //percorre a lista ate o final
+                      for (int i = 0; i < bicicletas.Count; i++)
+                        {
+                            //compara o nome de cada lista com a do usuario
+                            if (bicicletas[i] == busca)
+                            {
+                                bicicletas.RemoveAt(busca);
+                                Console.WriteLine ("\n Bike alugada com suscesso!");
+                           
                         break;
+                            }
+                        }
+                        if (!encontrada)
+                        {
+                            Console.WriteLine("Erro: bike não encontrada");
+                        }
+
+
                     case "0":
                         emExecucao = false;
                         break;
